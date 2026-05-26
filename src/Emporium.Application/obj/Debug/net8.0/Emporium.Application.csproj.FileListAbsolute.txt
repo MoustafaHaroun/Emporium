@@ -1,0 +1,16 @@
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\bin\Debug\net8.0\Emporium.Application.deps.json
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\bin\Debug\net8.0\Emporium.Application.dll
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\bin\Debug\net8.0\Emporium.Application.pdb
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\bin\Debug\net8.0\Emporium.Domain.dll
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\bin\Debug\net8.0\Emporium.Domain.pdb
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\obj\Debug\net8.0\Emporium.Application.csproj.AssemblyReference.cache
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\obj\Debug\net8.0\Emporium.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\obj\Debug\net8.0\Emporium.Application.AssemblyInfoInputs.cache
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\obj\Debug\net8.0\Emporium.Application.AssemblyInfo.cs
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\obj\Debug\net8.0\Emporium.Application.csproj.CoreCompileInputs.cache
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\obj\Debug\net8.0\Emporium.Application.sourcelink.json
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\obj\Debug\net8.0\Emporium.B8525411.Up2Date
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\obj\Debug\net8.0\Emporium.Application.dll
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\obj\Debug\net8.0\refint\Emporium.Application.dll
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\obj\Debug\net8.0\Emporium.Application.pdb
+C:\Users\Moust\Documents\Projects\Emporium\src\Emporium.Application\obj\Debug\net8.0\ref\Emporium.Application.dll

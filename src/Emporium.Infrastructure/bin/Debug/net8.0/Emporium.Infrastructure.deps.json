@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Emporium.Infrastructure/1.0.0": {
+        "dependencies": {
+          "Emporium.Application": "1.0.0",
+          "Emporium.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Emporium.Infrastructure.dll": {}
+        }
+      },
+      "Emporium.Application/1.0.0": {
+        "dependencies": {
+          "Emporium.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Emporium.Application.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Emporium.Domain/1.0.0": {
+        "runtime": {
+          "Emporium.Domain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Emporium.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Emporium.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Emporium.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
